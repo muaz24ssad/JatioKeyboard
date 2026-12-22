@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <SwitchPreference android:key="number_row" android:title="Enable number row" android:summary="Adds an extra row" android:defaultValue="true" />
+    <SwitchPreference android:key="large_number_row" android:title="Large number row" android:defaultValue="false" />
+    <SwitchPreference android:key="hide_hints" android:title="Hide long press hints" android:summary="Hide small labels from key corners for a cleaner view" android:defaultValue="false" />
+    <SwitchPreference android:key="resize" android:title="Enable keyboard resizing" android:defaultValue="false" />
+    <ListPreference android:key="height_portrait" android:title="Keyboard Height (Portrait)" android:summary="%s" android:defaultValue="100" android:entries="@array/height_names" android:entryValues="@array/height_values" android:dependency="resize" />
+    <ListPreference android:key="height_landscape" android:title="Keyboard Height (Landscape)" android:summary="%s" android:defaultValue="100" android:entries="@array/height_names" android:entryValues="@array/height_values" android:dependency="resize" />
+</PreferenceScreen>

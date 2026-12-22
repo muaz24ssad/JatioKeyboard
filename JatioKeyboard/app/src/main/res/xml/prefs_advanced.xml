@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <ListPreference android:key="vibe_ms" android:title="Keypress vibration duration" android:summary="%s" android:defaultValue="0" android:entries="@array/vibe_names" android:entryValues="@array/vibe_values" android:dependency="vibrate" />
+    <ListPreference android:key="long_press_ms" android:title="Key long press delay" android:summary="%s" android:defaultValue="300" android:entries="@array/lp_names" android:entryValues="@array/lp_values" />
+    <ListPreference android:key="space_delay" android:title="Space cursor long press delay" android:summary="%s" android:defaultValue="1000" android:entries="@array/sd_names" android:entryValues="@array/sd_values" />
+    <ListPreference android:key="space_speed" android:title="Space cursor speed" android:summary="%s" android:defaultValue="150" android:entries="@array/ss_names" android:entryValues="@array/ss_values" />
+    <SwitchPreference android:key="emoji_alt" android:title="Emoji for physical keyboard" android:summary="Physical Alt key shows the emoji palette" android:defaultValue="false" />
+</PreferenceScreen>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <SwitchPreference android:key="auto_cap" android:title="Auto-capitalization" android:summary="Capitalize the first word of each sentence (English layout)" android:defaultValue="true" />
+    <SwitchPreference android:key="double_space_period" android:title="Double-space period" android:summary="Double tap on spacebar inserts a period followed by a space" android:defaultValue="true" />
+    <SwitchPreference android:key="double_space_tab" android:title="Double-space tab" android:summary="Double tap on spacebar inserts a tab" android:defaultValue="false" />
+    <SwitchPreference android:key="clip_recent" android:title="Clipboard Recent Items" android:summary="Show recent copied or cut text in clipboard" android:defaultValue="true" />
+    <ListPreference android:key="clip_keep_ms" android:title="Keep copied text on Clipboard" android:summary="Time before automatically deleting unpinned items" android:defaultValue="0" android:entries="@array/keep_names" android:entryValues="@array/keep_values" />
+    <SwitchPreference android:key="vibrate" android:title="Vibrate on keypress" android:defaultValue="false" />
+    <SwitchPreference android:key="sound" android:title="Sound on keypress" android:defaultValue="false" />
+    <SwitchPreference android:key="popup" android:title="Popup on keypress" android:defaultValue="true" />
+    <SwitchPreference android:key="show_emoji_key" android:title="Show Emoji Key" android:summary="Switch to Emoji button" android:defaultValue="true" />
+    <SwitchPreference android:key="show_globe_key" android:title="Show Globe Key" android:summary="Switch keyboard language" android:defaultValue="true" />
+    <SwitchPreference android:key="allow_other_kb" android:title="Allow Other Keyboards" android:summary="Globe key switches to other keyboards also" android:defaultValue="false" />
+    <SwitchPreference android:key="volume_cursor" android:title="Volume cursor" android:summary="Use the volume keys to move the cursor" android:defaultValue="true" />
+</PreferenceScreen>
